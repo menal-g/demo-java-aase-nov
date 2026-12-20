@@ -8,7 +8,7 @@ public class Demo {
         System.out.println("Hello Menal");
 
         System.out.println(2027);
-        System.out.println('A');
+        System.out.println('B');
 
 
     }
